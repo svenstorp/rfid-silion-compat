@@ -14,7 +14,7 @@
     "serve:https": "cd dist && python3 << 'EOF'\nimport http.server\nimport ssl\nimport os\n\nserver = http.server.HTTPServer(('localhost', 8443), http.server.SimpleHTTPRequestHandler)\ncontext = ssl.SSLContext(ssl.PROTOCOL_TLS_SERVER)\ncontext.load_cert_chain('../cert.pem', '../key.pem')\nserver.socket = context.wrap_socket(server.socket, server_side=True)\nprint('Serving on https://localhost:8443')\nserver.serve_forever()\nEOF"
   },
   "devDependencies": {
-    "terser": "^5.47.1",
+    "terser": "^5.49.0",
     "typescript": "^6",
     "vite": "^8"
   }
