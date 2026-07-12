@@ -15,7 +15,7 @@
   },
   "devDependencies": {
     "terser": "^5.47.1",
-    "typescript": "^6",
+    "typescript": "^7",
     "vite": "^8"
   }
 }
